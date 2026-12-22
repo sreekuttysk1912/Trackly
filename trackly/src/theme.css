@@ -1,0 +1,1709 @@
+/* =========================================
+   TRACKLY GLOBAL THEME
+   ========================================= */
+
+:root,
+:root[data-theme="light"],
+body[data-theme="light"] {
+  color-scheme: light;
+  --app-bg: #f5f7fb;
+  --surface-bg: #ffffff;
+  --surface-secondary: #f1f5f9;
+  --text-primary: #1e293b;
+  --text-secondary: #64748b;
+  --border-color: #e2e8f0;
+  --input-bg: #ffffff;
+  --hover-bg: #f1f5f9;
+  --table-header-bg: #f8fafc;
+}
+
+:root[data-theme="dark"],
+body[data-theme="dark"] {
+  color-scheme: dark;
+  --app-bg: #111827;
+  --surface-bg: #222735;
+  --surface-secondary: #293142;
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --border-color: #3a4355;
+  --input-bg: #293142;
+  --hover-bg: #30394b;
+  --table-header-bg: #293142;
+}
+
+/* Base application */
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  background: var(--app-bg);
+  color: var(--text-primary);
+}
+
+.app,
+.main,
+.page-content {
+  background-color: var(--app-bg);
+  color: var(--text-primary);
+}
+
+/* Common panels */
+.card,
+.settings-card,
+.expense-card,
+.budget-card,
+.report-card,
+.group-card,
+.notification-card,
+.profile-card,
+[class*="summary-card"],
+[class*="stat-card"],
+[class*="budget-card"],
+[class*="expense-card"],
+[class*="group-card"],
+[class*="profile-card"],
+[class*="notification-card"] {
+  background-color: var(--surface-bg);
+  color: var(--text-primary);
+  border-color: var(--border-color);
+}
+
+/* Common banners and hero sections */
+[data-theme] .hero,
+[data-theme] .page-header,
+[data-theme] .dashboard-header,
+[data-theme] .welcome-banner,
+[data-theme] .groups-header,
+[data-theme] .profile-banner {
+  background-color: var(--surface-bg);
+  color: var(--text-primary);
+}
+
+/* Main typography */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+label,
+th,
+td {
+  color: var(--text-primary);
+}
+
+p,
+small,
+.text-muted {
+  color: var(--text-secondary);
+}
+
+/* Form controls */
+input:not([type="checkbox"]):not([type="radio"]),
+select,
+textarea {
+  background-color: var(--input-bg);
+  color: var(--text-primary);
+  border-color: var(--border-color);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--text-secondary);
+  opacity: 1;
+}
+
+option {
+  background-color: var(--surface-bg);
+  color: var(--text-primary);
+}
+
+/* Tables */
+table {
+  color: var(--text-primary);
+  border-color: var(--border-color);
+}
+
+thead,
+th {
+  background-color: var(--table-header-bg);
+  color: var(--text-primary);
+}
+
+td {
+  background-color: var(--surface-bg);
+  color: var(--text-primary);
+  border-color: var(--border-color);
+}
+
+tr:hover td {
+  background-color: var(--hover-bg);
+}
+
+/* Common nested content wrappers */
+.panel,
+.section-card,
+.content-card,
+.form-card,
+.info-card,
+.empty-state,
+.receipt-instructions {
+  background-color: var(--surface-bg);
+  color: var(--text-primary);
+  border-color: var(--border-color);
+}
+
+/* Settings */
+.settings-page {
+  color: var(--text-primary);
+}
+
+.settings-title h3,
+.settings-option h4,
+.settings-option strong {
+  color: var(--text-primary);
+}
+
+.settings-title p,
+.settings-option p,
+.settings-theme-status {
+  color: var(--text-secondary);
+}
+
+.settings-option {
+  border-color: var(--border-color);
+}
+
+/* Navigation */
+.sidebar,
+.navbar {
+  color: var(--text-primary);
+  border-color: var(--border-color);
+}
+
+/* Transitions */
+.app,
+.main,
+.page-content,
+.sidebar,
+.navbar,
+.card,
+.settings-card {
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+/* ===== DASHBOARD DARK MODE FIX ===== */
+
+html[data-theme="dark"] .dashboard-hero,
+html[data-theme="dark"] .dashboard-stat-card,
+html[data-theme="dark"] .dashboard-card,
+html[data-theme="dark"] .dashboard-panel,
+html[data-theme="dark"] .transactions-card,
+html[data-theme="dark"] .dashboard-action-card,
+html[data-theme="dark"] .dashboard-group-budget-row {
+  background-color: #222735 !important;
+  color: #f1f5f9 !important;
+  border-color: #3a4355 !important;
+}
+
+html[data-theme="dark"] .dashboard-hero h1,
+html[data-theme="dark"] .dashboard-hero p,
+html[data-theme="dark"] .dashboard-card h3,
+html[data-theme="dark"] .dashboard-card h4,
+html[data-theme="dark"] .dashboard-card p,
+html[data-theme="dark"] .dashboard-card strong,
+html[data-theme="dark"] .dashboard-action-card strong,
+html[data-theme="dark"] .dashboard-action-card small,
+html[data-theme="dark"] .dashboard-stat-content h2,
+html[data-theme="dark"] .dashboard-stat-content p {
+  color: #f1f5f9 !important;
+}
+
+html[data-theme="dark"] .dashboard-chart-track {
+  background-color: #374151 !important;
+}
+
+html[data-theme="dark"] .dashboard-chart-label,
+html[data-theme="dark"] .dashboard-transaction-info,
+html[data-theme="dark"] .dashboard-transaction-right {
+  color: #e2e8f0 !important;
+}
+
+html[data-theme="dark"] .dashboard-transaction {
+  background-color: #222735 !important;
+  border-color: #3a4355 !important;
+}
+
+/* =========================================
+   TRACKLY DASHBOARD - DARK MODE FIX
+   ========================================= */
+
+html[data-theme="dark"] .trackly-dashboard,
+body[data-theme="dark"] .trackly-dashboard {
+  --trackly-text: #f1f5f9;
+  --trackly-muted: #cbd5e1;
+  --trackly-card: #1e293b;
+  --trackly-border: #3b475a;
+  --trackly-hover: #334155;
+  --trackly-shadow: none;
+
+  color: var(--trackly-text) !important;
+}
+
+/* Dashboard hero */
+html[data-theme="dark"] .trackly-dashboard .dashboard-hero,
+body[data-theme="dark"] .trackly-dashboard .dashboard-hero {
+  background: linear-gradient(120deg, #1e293b, #27243b) !important;
+  border-color: #3b475a !important;
+  color: #f1f5f9 !important;
+}
+
+html[data-theme="dark"] .trackly-dashboard .dashboard-hero h1,
+html[data-theme="dark"] .trackly-dashboard .dashboard-hero p,
+html[data-theme="dark"] .trackly-dashboard .dashboard-hero span,
+html[data-theme="dark"] .trackly-dashboard .dashboard-eyebrow,
+html[data-theme="dark"] .trackly-dashboard .dashboard-date {
+  color: #f1f5f9 !important;
+}
+
+/* Summary cards and dashboard panels */
+html[data-theme="dark"] .trackly-dashboard .summary-card,
+html[data-theme="dark"] .trackly-dashboard .dashboard-stat-card,
+html[data-theme="dark"] .trackly-dashboard .dashboard-card,
+html[data-theme="dark"] .trackly-dashboard .dashboard-panel,
+html[data-theme="dark"] .trackly-dashboard .dashboard-action-card,
+html[data-theme="dark"] .trackly-dashboard .dashboard-group-budget-row,
+html[data-theme="dark"] .trackly-dashboard .dashboard-transaction {
+  background: #1e293b !important;
+  color: #f1f5f9 !important;
+  border-color: #3b475a !important;
+  box-shadow: none !important;
+}
+
+/* Headings and important text */
+html[data-theme="dark"] .trackly-dashboard h1,
+html[data-theme="dark"] .trackly-dashboard h2,
+html[data-theme="dark"] .trackly-dashboard h3,
+html[data-theme="dark"] .trackly-dashboard h4,
+html[data-theme="dark"] .trackly-dashboard strong,
+html[data-theme="dark"] .trackly-dashboard .dashboard-budget-total,
+html[data-theme="dark"] .trackly-dashboard .dashboard-budget-caption,
+html[data-theme="dark"] .trackly-dashboard .dashboard-budget-info,
+html[data-theme="dark"] .trackly-dashboard .dashboard-chart-label,
+html[data-theme="dark"] .trackly-dashboard .dashboard-action-text,
+html[data-theme="dark"] .trackly-dashboard .dashboard-transaction-info,
+html[data-theme="dark"] .trackly-dashboard .dashboard-transaction-right {
+  color: #f1f5f9 !important;
+}
+
+/* Descriptions and secondary text */
+html[data-theme="dark"] .trackly-dashboard .summary-card p,
+html[data-theme="dark"] .trackly-dashboard .dashboard-stat-content p,
+html[data-theme="dark"] .trackly-dashboard .dashboard-transaction-info small,
+html[data-theme="dark"] .trackly-dashboard .dashboard-transaction-right small,
+html[data-theme="dark"] .trackly-dashboard .dashboard-transaction-group,
+html[data-theme="dark"] .trackly-dashboard .dashboard-action-text small,
+html[data-theme="dark"] .trackly-dashboard .card-header p,
+html[data-theme="dark"] .trackly-dashboard .dashboard-empty-state p {
+  color: #cbd5e1 !important;
+}
+
+/* Chart backgrounds and progress tracks */
+html[data-theme="dark"] .trackly-dashboard .dashboard-chart-track,
+html[data-theme="dark"] .trackly-dashboard .progress-bar {
+  background-color: #374151 !important;
+}
+
+/* Dividers and transaction borders */
+html[data-theme="dark"] .trackly-dashboard .dashboard-chart-footer,
+html[data-theme="dark"] .trackly-dashboard .dashboard-budget-link,
+html[data-theme="dark"] .trackly-dashboard .dashboard-group-budget-row,
+html[data-theme="dark"] .trackly-dashboard .dashboard-transaction {
+  border-color: #3b475a !important;
+}
+
+/* Empty states */
+html[data-theme="dark"] .trackly-dashboard .dashboard-empty-state h4 {
+  color: #f1f5f9 !important;
+}
+
+/* Hover effects */
+html[data-theme="dark"] .trackly-dashboard .dashboard-action-card:hover,
+html[data-theme="dark"] .trackly-dashboard .dashboard-transaction:hover {
+  background-color: #273449 !important;
+}
+
+/* =========================================
+   TRACKLY GROUPS - DARK MODE FIX
+   ========================================= */
+
+html[data-theme="dark"] .groups-page,
+body[data-theme="dark"] .groups-page,
+html[data-theme="dark"] .groups-container,
+body[data-theme="dark"] .groups-container {
+  background-color: #0f172a !important;
+  color: #f1f5f9 !important;
+}
+
+/* Group cards, panels and sections */
+html[data-theme="dark"] .groups-page .group-card,
+html[data-theme="dark"] .groups-container .group-card,
+html[data-theme="dark"] .groups-page .groups-card,
+html[data-theme="dark"] .groups-page .group-details,
+html[data-theme="dark"] .groups-page .group-form,
+html[data-theme="dark"] .groups-page .groups-list,
+html[data-theme="dark"] .groups-page .card,
+html[data-theme="dark"] .groups-container .card {
+  background-color: #1e293b !important;
+  color: #f1f5f9 !important;
+  border-color: #3b475a !important;
+  box-shadow: none !important;
+}
+
+/* Headings and important text */
+html[data-theme="dark"] .groups-page h1,
+html[data-theme="dark"] .groups-page h2,
+html[data-theme="dark"] .groups-page h3,
+html[data-theme="dark"] .groups-page h4,
+html[data-theme="dark"] .groups-page strong,
+html[data-theme="dark"] .groups-page label,
+html[data-theme="dark"] .groups-container h1,
+html[data-theme="dark"] .groups-container h2,
+html[data-theme="dark"] .groups-container h3,
+html[data-theme="dark"] .groups-container h4,
+html[data-theme="dark"] .groups-container label {
+  color: #f1f5f9 !important;
+}
+
+/* Paragraphs and secondary text */
+html[data-theme="dark"] .groups-page p,
+html[data-theme="dark"] .groups-page small,
+html[data-theme="dark"] .groups-page span,
+html[data-theme="dark"] .groups-page .text-muted,
+html[data-theme="dark"] .groups-container p,
+html[data-theme="dark"] .groups-container small {
+  color: #cbd5e1;
+}
+
+/* Form fields */
+html[data-theme="dark"] .groups-page input:not([type="checkbox"]):not([type="radio"]),
+html[data-theme="dark"] .groups-page select,
+html[data-theme="dark"] .groups-page textarea,
+html[data-theme="dark"] .groups-container input:not([type="checkbox"]):not([type="radio"]),
+html[data-theme="dark"] .groups-container select,
+html[data-theme="dark"] .groups-container textarea {
+  background-color: #0f172a !important;
+  color: #f1f5f9 !important;
+  border-color: #475569 !important;
+}
+
+html[data-theme="dark"] .groups-page input::placeholder,
+html[data-theme="dark"] .groups-page textarea::placeholder,
+html[data-theme="dark"] .groups-container input::placeholder,
+html[data-theme="dark"] .groups-container textarea::placeholder {
+  color: #94a3b8 !important;
+}
+
+html[data-theme="dark"] .groups-page option,
+html[data-theme="dark"] .groups-container option {
+  background-color: #1e293b;
+  color: #f1f5f9;
+}
+
+/* Tables */
+html[data-theme="dark"] .groups-page table,
+html[data-theme="dark"] .groups-page th,
+html[data-theme="dark"] .groups-page td,
+html[data-theme="dark"] .groups-container table,
+html[data-theme="dark"] .groups-container th,
+html[data-theme="dark"] .groups-container td {
+  color: #f1f5f9 !important;
+  border-color: #3b475a !important;
+}
+
+html[data-theme="dark"] .groups-page th,
+html[data-theme="dark"] .groups-container th {
+  background-color: #273449 !important;
+}
+
+html[data-theme="dark"] .groups-page tr:hover,
+html[data-theme="dark"] .groups-container tr:hover {
+  background-color: #273449 !important;
+}
+
+/* Group separators and nested sections */
+html[data-theme="dark"] .groups-page hr,
+html[data-theme="dark"] .groups-container hr {
+  border-color: #3b475a !important;
+}
+
+/* Buttons: preserve existing button colors where possible */
+html[data-theme="dark"] .groups-page button:not(.primary):not(.btn-primary),
+html[data-theme="dark"] .groups-container button:not(.primary):not(.btn-primary) {
+  border-color: #475569;
+}
+
+/* Links */
+html[data-theme="dark"] .groups-page a,
+html[data-theme="dark"] .groups-container a {
+  color: #93c5fd;
+}
+
+/* ===== TRACKLY DASHBOARD: REMAINING DARK MODE FIXES ===== */
+
+/* Fix pale buttons such as View Budget and View All */
+html[data-theme="dark"] .trackly-dashboard button,
+body[data-theme="dark"] .trackly-dashboard button {
+  color: #f1f5f9;
+  border-color: #475569;
+}
+
+/* Common dashboard button variants */
+html[data-theme="dark"] .trackly-dashboard .dashboard-budget-link,
+html[data-theme="dark"] .trackly-dashboard .dashboard-action-card button,
+html[data-theme="dark"] .trackly-dashboard .view-all,
+html[data-theme="dark"] .trackly-dashboard .view-budget {
+  background-color: #334155 !important;
+  color: #f8fafc !important;
+  border-color: #475569 !important;
+}
+
+/* Quick Action icon boxes: retain their colors, darken pale backgrounds */
+html[data-theme="dark"] .trackly-dashboard .dashboard-action-icon {
+  background-color: #334155 !important;
+  color: #e2e8f0 !important;
+}
+
+/* Ensure icons inside quick actions remain visible */
+html[data-theme="dark"] .trackly-dashboard .dashboard-action-icon svg {
+  color: #e2e8f0 !important;
+  stroke: currentColor;
+}
+
+/* Darken any remaining light card surfaces */
+html[data-theme="dark"] .trackly-dashboard .dashboard-card,
+html[data-theme="dark"] .trackly-dashboard .dashboard-panel,
+html[data-theme="dark"] .trackly-dashboard .summary-card,
+html[data-theme="dark"] .trackly-dashboard .dashboard-action-card,
+html[data-theme="dark"] .trackly-dashboard .transactions-card {
+  background-color: #1e293b !important;
+  color: #f1f5f9 !important;
+  border-color: #3b475a !important;
+}
+
+/* Make dashboard button labels readable */
+html[data-theme="dark"] .trackly-dashboard button *,
+html[data-theme="dark"] .trackly-dashboard .dashboard-budget-link,
+html[data-theme="dark"] .trackly-dashboard .dashboard-action-card {
+  text-shadow: none !important;
+}
+
+/* Recent transaction rows */
+html[data-theme="dark"] .trackly-dashboard .dashboard-transaction,
+html[data-theme="dark"] .trackly-dashboard .transaction {
+  background-color: #1e293b !important;
+  color: #f1f5f9 !important;
+  border-color: #3b475a !important;
+}
+
+/* ===== FIX REMAINING WHITE AREAS IN DASHBOARD ===== */
+
+/* Dashboard lower sections and containers */
+html[data-theme="dark"] .trackly-dashboard .dashboard-budget-card,
+html[data-theme="dark"] .trackly-dashboard .dashboard-group-breakdown,
+html[data-theme="dark"] .trackly-dashboard .dashboard-group-budget-row,
+html[data-theme="dark"] .trackly-dashboard .dashboard-quick-section,
+html[data-theme="dark"] .trackly-dashboard .dashboard-transactions-panel,
+html[data-theme="dark"] .trackly-dashboard .transactions-card,
+html[data-theme="dark"] .trackly-dashboard .dashboard-card {
+  background: #1e293b !important;
+  color: #f1f5f9 !important;
+  border-color: #3b475a !important;
+}
+
+/* White area at the right edge: transaction panel and nested elements */
+html[data-theme="dark"] .trackly-dashboard .dashboard-transactions-panel *,
+html[data-theme="dark"] .trackly-dashboard .transactions-card * {
+  border-color: #3b475a;
+}
+
+/* Recent transaction list and rows */
+html[data-theme="dark"] .trackly-dashboard .dashboard-transaction-list,
+html[data-theme="dark"] .trackly-dashboard .transaction-list,
+html[data-theme="dark"] .trackly-dashboard .dashboard-transaction,
+html[data-theme="dark"] .trackly-dashboard .transaction {
+  background-color: #1e293b !important;
+  color: #f1f5f9 !important;
+}
+
+/* Nested containers that may still have a white background */
+html[data-theme="dark"] .trackly-dashboard .dashboard-transactions-panel > div,
+html[data-theme="dark"] .trackly-dashboard .transactions-card > div,
+html[data-theme="dark"] .trackly-dashboard .dashboard-group-breakdown > div {
+  background-color: transparent;
+}
+
+/* Make the page background consistent around cards */
+html[data-theme="dark"] .trackly-dashboard {
+  background-color: transparent !important;
+}
+
+/* ===== FINAL DASHBOARD DARK MODE PATCH ===== */
+
+/* Fix the light blue background behind Quick Actions */
+html[data-theme="dark"] .trackly-dashboard .dashboard-quick-section,
+html[data-theme="dark"] .trackly-dashboard .dashboard-quick-grid,
+html[data-theme="dark"] .trackly-dashboard .dashboard-quick-section > div,
+html[data-theme="dark"] .trackly-dashboard .dashboard-section,
+html[data-theme="dark"] .trackly-dashboard .dashboard-quick-section .dashboard-section-title {
+  background-color: transparent !important;
+  color: #f1f5f9 !important;
+}
+
+/* Fix any light background in the area between dashboard cards */
+html[data-theme="dark"] .trackly-dashboard,
+html[data-theme="dark"] .trackly-dashboard .dashboard-modern,
+html[data-theme="dark"] .trackly-dashboard .dashboard-content {
+  background-color: transparent !important;
+}
+
+/* Fix View Budget and View All buttons */
+html[data-theme="dark"] .trackly-dashboard .dashboard-budget-link,
+html[data-theme="dark"] .trackly-dashboard .dashboard-transactions-panel button,
+html[data-theme="dark"] .trackly-dashboard .transactions-card button,
+html[data-theme="dark"] .trackly-dashboard button {
+  background-color: #334155 !important;
+  color: #ffffff !important;
+  border: 1px solid #475569 !important;
+}
+
+/* Keep button text and icons visible */
+html[data-theme="dark"] .trackly-dashboard button *,
+html[data-theme="dark"] .trackly-dashboard button svg {
+  color: #ffffff !important;
+  fill: currentColor;
+  stroke: currentColor;
+}
+
+/* Keep the main cards dark */
+html[data-theme="dark"] .trackly-dashboard .dashboard-card,
+html[data-theme="dark"] .trackly-dashboard .dashboard-panel,
+html[data-theme="dark"] .trackly-dashboard .dashboard-transactions-panel,
+html[data-theme="dark"] .trackly-dashboard .transactions-card {
+  background-color: #1e293b !important;
+  color: #f1f5f9 !important;
+  border-color: #3b475a !important;
+}
+
+/* =========================================
+   TRACKLY ADD EXPENSES - DARK MODE FIX
+   ========================================= */
+
+/* Main Add Expense page */
+html[data-theme="dark"] .add-expense-page,
+html[data-theme="dark"] .add-expenses-page,
+html[data-theme="dark"] .expense-form,
+html[data-theme="dark"] .add-expense-container,
+body[data-theme="dark"] .add-expense-page,
+body[data-theme="dark"] .add-expenses-page,
+body[data-theme="dark"] .expense-form,
+body[data-theme="dark"] .add-expense-container {
+  background-color: #1e293b !important;
+  color: #f1f5f9 !important;
+}
+
+/* Expense type, details, description and receipt sections */
+html[data-theme="dark"] .add-expense-page section,
+html[data-theme="dark"] .add-expenses-page section,
+html[data-theme="dark"] .expense-form section,
+html[data-theme="dark"] .expense-section,
+html[data-theme="dark"] .expense-details,
+html[data-theme="dark"] .receipt-section {
+  color: #f1f5f9 !important;
+  border-color: #475569 !important;
+}
+
+/* All form fields */
+html[data-theme="dark"] .add-expense-page input,
+html[data-theme="dark"] .add-expense-page select,
+html[data-theme="dark"] .add-expense-page textarea,
+html[data-theme="dark"] .add-expenses-page input,
+html[data-theme="dark"] .add-expenses-page select,
+html[data-theme="dark"] .add-expenses-page textarea,
+html[data-theme="dark"] .expense-form input,
+html[data-theme="dark"] .expense-form select,
+html[data-theme="dark"] .expense-form textarea,
+html[data-theme="dark"] .add-expense-container input,
+html[data-theme="dark"] .add-expense-container select,
+html[data-theme="dark"] .add-expense-container textarea {
+  background-color: #273449 !important;
+  color: #f1f5f9 !important;
+  border-color: #475569 !important;
+}
+
+/* Placeholder text */
+html[data-theme="dark"] .add-expense-page input::placeholder,
+html[data-theme="dark"] .add-expense-page textarea::placeholder,
+html[data-theme="dark"] .add-expenses-page input::placeholder,
+html[data-theme="dark"] .add-expenses-page textarea::placeholder,
+html[data-theme="dark"] .expense-form input::placeholder,
+html[data-theme="dark"] .expense-form textarea::placeholder {
+  color: #b6c2d2 !important;
+  opacity: 1;
+}
+
+/* Dropdown options */
+html[data-theme="dark"] .add-expense-page option,
+html[data-theme="dark"] .add-expenses-page option,
+html[data-theme="dark"] .expense-form option {
+  background-color: #1e293b !important;
+  color: #f1f5f9 !important;
+}
+
+/* Labels and section headings */
+html[data-theme="dark"] .add-expense-page h1,
+html[data-theme="dark"] .add-expense-page h2,
+html[data-theme="dark"] .add-expense-page h3,
+html[data-theme="dark"] .add-expense-page h4,
+html[data-theme="dark"] .add-expense-page label,
+html[data-theme="dark"] .add-expenses-page h1,
+html[data-theme="dark"] .add-expenses-page h2,
+html[data-theme="dark"] .add-expenses-page h3,
+html[data-theme="dark"] .add-expenses-page h4,
+html[data-theme="dark"] .add-expenses-page label,
+html[data-theme="dark"] .expense-form h2,
+html[data-theme="dark"] .expense-form h3,
+html[data-theme="dark"] .expense-form label {
+  color: #f1f5f9 !important;
+}
+
+/* Receipt and Scan with OCR cards */
+html[data-theme="dark"] .add-expense-page .receipt-card,
+html[data-theme="dark"] .add-expense-page .ocr-card,
+html[data-theme="dark"] .add-expense-page .scan-ocr-card,
+html[data-theme="dark"] .add-expenses-page .receipt-card,
+html[data-theme="dark"] .add-expenses-page .ocr-card,
+html[data-theme="dark"] .expense-form .receipt-card,
+html[data-theme="dark"] .expense-form .ocr-card {
+  background-color: #1e293b !important;
+  color: #f1f5f9 !important;
+  border-color: #475569 !important;
+}
+
+/* Cancel button: dark background and readable text */
+html[data-theme="dark"] .add-expense-page button,
+html[data-theme="dark"] .add-expenses-page button,
+html[data-theme="dark"] .expense-form button {
+  color: #f1f5f9;
+}
+
+html[data-theme="dark"] .add-expense-page button[type="button"],
+html[data-theme="dark"] .add-expenses-page button[type="button"],
+html[data-theme="dark"] .expense-form button[type="button"] {
+  background-color: #334155 !important;
+  color: #f8fafc !important;
+  border-color: #475569 !important;
+}
+
+/* Keep the primary Save Expense button purple */
+html[data-theme="dark"] .add-expense-page button[type="submit"],
+html[data-theme="dark"] .add-expenses-page button[type="submit"],
+html[data-theme="dark"] .expense-form button[type="submit"] {
+  background-color: #5b4bdb !important;
+  color: #ffffff !important;
+  border-color: #5b4bdb !important;
+}
+
+/* Icons inside light icon containers */
+html[data-theme="dark"] .add-expense-page .section-icon,
+html[data-theme="dark"] .add-expenses-page .section-icon,
+html[data-theme="dark"] .expense-form .section-icon {
+  background-color: #334155 !important;
+  color: #e2e8f0 !important;
+}
+
+/* Separators */
+html[data-theme="dark"] .add-expense-page hr,
+html[data-theme="dark"] .add-expenses-page hr,
+html[data-theme="dark"] .expense-form hr {
+  border-color: #475569 !important;
+}
+
+/* =========================================
+   TRACKLY GROUPS - FINAL DARK MODE FIX
+   ========================================= */
+
+/* Groups page main background */
+html[data-theme="dark"] .groups-page,
+html[data-theme="dark"] .groups-container,
+body[data-theme="dark"] .groups-page,
+body[data-theme="dark"] .groups-container {
+  background-color: #0f172a !important;
+  color: #f1f5f9 !important;
+}
+
+/* Header / Shared Finances banner */
+html[data-theme="dark"] .groups-page .groups-hero,
+html[data-theme="dark"] .groups-page .groups-header,
+html[data-theme="dark"] .groups-page .groups-banner,
+html[data-theme="dark"] .groups-container .groups-hero,
+html[data-theme="dark"] .groups-container .groups-header {
+  background: #1e293b !important;
+  color: #f1f5f9 !important;
+  border-color: #3b475a !important;
+}
+
+/* Summary boxes: Total Groups, Memberships, Combined Budget */
+html[data-theme="dark"] .groups-page .stat-card,
+html[data-theme="dark"] .groups-page .summary-card,
+html[data-theme="dark"] .groups-page .group-stat-card,
+html[data-theme="dark"] .groups-page .stat-box,
+html[data-theme="dark"] .groups-container .stat-card,
+html[data-theme="dark"] .groups-container .summary-card {
+  background-color: #1e293b !important;
+  color: #f1f5f9 !important;
+  border-color: #3b475a !important;
+}
+
+/* Group cards */
+html[data-theme="dark"] .groups-page .group-card,
+html[data-theme="dark"] .groups-container .group-card {
+  background-color: #1e293b !important;
+  color: #f1f5f9 !important;
+  border-color: #3b475a !important;
+}
+
+/* Group code panel */
+html[data-theme="dark"] .groups-page .group-code,
+html[data-theme="dark"] .groups-page .group-code-box,
+html[data-theme="dark"] .groups-page .group-code-section,
+html[data-theme="dark"] .groups-page .group-invite-section,
+html[data-theme="dark"] .groups-container .group-code,
+html[data-theme="dark"] .groups-container .group-code-box {
+  background-color: #273449 !important;
+  color: #f1f5f9 !important;
+  border-color: #475569 !important;
+}
+
+/* Refresh, delete, copy and invite buttons */
+html[data-theme="dark"] .groups-page button,
+html[data-theme="dark"] .groups-container button {
+  color: #f1f5f9;
+}
+
+/* Secondary buttons */
+html[data-theme="dark"] .groups-page button:not(.primary):not(.btn-primary):not(.create-group-btn),
+html[data-theme="dark"] .groups-container button:not(.primary):not(.btn-primary):not(.create-group-btn) {
+  background-color: #334155 !important;
+  color: #f8fafc !important;
+  border-color: #475569 !important;
+}
+
+/* Preserve purple primary actions */
+html[data-theme="dark"] .groups-page .create-group-btn,
+html[data-theme="dark"] .groups-page .primary,
+html[data-theme="dark"] .groups-page .btn-primary,
+html[data-theme="dark"] .groups-container .create-group-btn,
+html[data-theme="dark"] .groups-container .primary,
+html[data-theme="dark"] .groups-container .btn-primary {
+  background-color: #5b4bdb !important;
+  color: #ffffff !important;
+  border-color: #5b4bdb !important;
+}
+
+/* Headings, group names and summary text */
+html[data-theme="dark"] .groups-page h1,
+html[data-theme="dark"] .groups-page h2,
+html[data-theme="dark"] .groups-page h3,
+html[data-theme="dark"] .groups-page h4,
+html[data-theme="dark"] .groups-page strong,
+html[data-theme="dark"] .groups-page label,
+html[data-theme="dark"] .groups-container h1,
+html[data-theme="dark"] .groups-container h2,
+html[data-theme="dark"] .groups-container h3,
+html[data-theme="dark"] .groups-container h4 {
+  color: #f1f5f9 !important;
+}
+
+/* Search field */
+html[data-theme="dark"] .groups-page input,
+html[data-theme="dark"] .groups-container input {
+  background-color: #273449 !important;
+  color: #f1f5f9 !important;
+  border-color: #475569 !important;
+}
+
+html[data-theme="dark"] .groups-page input::placeholder,
+html[data-theme="dark"] .groups-container input::placeholder {
+  color: #b6c2d2 !important;
+  opacity: 1;
+}
+
+/* Pale icon backgrounds */
+html[data-theme="dark"] .groups-page .stat-icon,
+html[data-theme="dark"] .groups-page .group-icon,
+html[data-theme="dark"] .groups-page .icon-box,
+html[data-theme="dark"] .groups-container .stat-icon,
+html[data-theme="dark"] .groups-container .group-icon {
+  background-color: #334155 !important;
+  color: #e2e8f0 !important;
+}
+
+/* Icons inside buttons */
+html[data-theme="dark"] .groups-page button svg,
+html[data-theme="dark"] .groups-container button svg {
+  color: currentColor !important;
+}
+
+/* Member details and dividers */
+html[data-theme="dark"] .groups-page hr,
+html[data-theme="dark"] .groups-page .group-card *,
+html[data-theme="dark"] .groups-container hr {
+  border-color: #3b475a;
+}
+
+/* ===== GROUP CODE VISIBILITY FIX ===== */
+
+/* Group code panel above Invite Member */
+html[data-theme="dark"] .group-code,
+html[data-theme="dark"] .group-code-box,
+html[data-theme="dark"] .group-code-section,
+html[data-theme="dark"] .group-invite-section,
+html[data-theme="dark"] .group-card .group-code,
+html[data-theme="dark"] .group-card .group-code-box,
+html[data-theme="dark"] .group-card .group-invite-section {
+  background: #273449 !important;
+  color: #f8fafc !important;
+  border: 1px solid #475569 !important;
+}
+
+/* Group code label */
+html[data-theme="dark"] .group-code label,
+html[data-theme="dark"] .group-code-box label,
+html[data-theme="dark"] .group-code-section label,
+html[data-theme="dark"] .group-invite-section label,
+html[data-theme="dark"] .group-card .group-code small,
+html[data-theme="dark"] .group-card .group-code-box small {
+  color: #cbd5e1 !important;
+}
+
+/* Actual code text, e.g. JZ562Q or DBUATE */
+html[data-theme="dark"] .group-code strong,
+html[data-theme="dark"] .group-code-box strong,
+html[data-theme="dark"] .group-code-section strong,
+html[data-theme="dark"] .group-invite-section strong,
+html[data-theme="dark"] .group-card code,
+html[data-theme="dark"] .group-card .group-code-text,
+html[data-theme="dark"] .group-card .group-code-value {
+  color: #ffffff !important;
+  opacity: 1 !important;
+}
+
+/* Copy button inside the group code panel */
+html[data-theme="dark"] .group-code button,
+html[data-theme="dark"] .group-code-box button,
+html[data-theme="dark"] .group-code-section button,
+html[data-theme="dark"] .group-invite-section button {
+  background: #334155 !important;
+  color: #ffffff !important;
+  border-color: #64748b !important;
+}
+
+/* Do not leave the group code text faded */
+html[data-theme="dark"] .group-card .group-code *,
+html[data-theme="dark"] .group-card .group-code-box *,
+html[data-theme="dark"] .group-card .group-code-section *,
+html[data-theme="dark"] .group-card .group-invite-section * {
+  opacity: 1;
+}
+
+/* ===== TRACKLY: ACTUAL GROUP CODE SECTION FIX ===== */
+
+/* Group code box */
+html[data-theme="dark"] .group-modern-code,
+body[data-theme="dark"] .group-modern-code {
+  background: #273449 !important;
+  background-color: #273449 !important;
+  color: #f8fafc !important;
+  border: 1px solid #475569 !important;
+  border-radius: 10px !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* Group Code label */
+html[data-theme="dark"] .group-modern-code small,
+body[data-theme="dark"] .group-modern-code small {
+  color: #cbd5e1 !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* Actual invitation code */
+html[data-theme="dark"] .group-modern-code strong,
+html[data-theme="dark"] .group-modern-code code,
+html[data-theme="dark"] .group-modern-code span,
+body[data-theme="dark"] .group-modern-code strong,
+body[data-theme="dark"] .group-modern-code code,
+body[data-theme="dark"] .group-modern-code span {
+  color: #ffffff !important;
+  background: transparent !important;
+  -webkit-text-fill-color: #ffffff !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  font-weight: 800 !important;
+}
+
+/* Copy-code button */
+html[data-theme="dark"] .group-modern-code button,
+body[data-theme="dark"] .group-modern-code button {
+  background: #334155 !important;
+  color: #ffffff !important;
+  border: 1px solid #64748b !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* Copy icon */
+html[data-theme="dark"] .group-modern-code button i,
+html[data-theme="dark"] .group-modern-code button svg,
+body[data-theme="dark"] .group-modern-code button i,
+body[data-theme="dark"] .group-modern-code button svg {
+  color: #ffffff !important;
+  fill: currentColor !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* Keep the code visible in light mode too */
+html[data-theme="light"] .group-modern-code,
+body[data-theme="light"] .group-modern-code {
+  background: #f1f5f9 !important;
+  color: #1e293b !important;
+  border: 1px solid #cbd5e1 !important;
+}
+
+html[data-theme="light"] .group-modern-code small,
+body[data-theme="light"] .group-modern-code small {
+  color: #475569 !important;
+}
+
+html[data-theme="light"] .group-modern-code strong,
+body[data-theme="light"] .group-modern-code strong {
+  color: #0f172a !important;
+  -webkit-text-fill-color: #0f172a !important;
+  opacity: 1 !important;
+}
+
+/* =========================================
+   TRACKLY BUDGET MODULE - LIGHT & DARK FIX
+   ========================================= */
+
+/* Dark mode: main budget page */
+html[data-theme="dark"] .budget-page,
+html[data-theme="dark"] .budget-container,
+html[data-theme="dark"] .budget-modern,
+body[data-theme="dark"] .budget-page,
+body[data-theme="dark"] .budget-container,
+body[data-theme="dark"] .budget-modern {
+  background-color: #0f172a !important;
+  color: #f1f5f9 !important;
+}
+
+/* Dark mode: personal and group budget cards */
+html[data-theme="dark"] .personal-budget,
+html[data-theme="dark"] .personal-budget-card,
+html[data-theme="dark"] .group-budget-card,
+html[data-theme="dark"] .budget-card,
+html[data-theme="dark"] .budget-section,
+body[data-theme="dark"] .personal-budget,
+body[data-theme="dark"] .personal-budget-card,
+body[data-theme="dark"] .group-budget-card,
+body[data-theme="dark"] .budget-card,
+body[data-theme="dark"] .budget-section {
+  background: #1e293b !important;
+  background-color: #1e293b !important;
+  color: #f1f5f9 !important;
+  border: 1px solid #3b475a !important;
+  box-shadow: none !important;
+}
+
+/* Dark mode: text inside budget cards */
+html[data-theme="dark"] .budget-page h1,
+html[data-theme="dark"] .budget-page h2,
+html[data-theme="dark"] .budget-page h3,
+html[data-theme="dark"] .budget-page h4,
+html[data-theme="dark"] .budget-container h1,
+html[data-theme="dark"] .budget-container h2,
+html[data-theme="dark"] .budget-container h3,
+html[data-theme="dark"] .budget-container h4,
+html[data-theme="dark"] .budget-card label,
+html[data-theme="dark"] .budget-card strong,
+html[data-theme="dark"] .group-budget-card strong {
+  color: #f1f5f9 !important;
+}
+
+/* Dark mode: inputs */
+html[data-theme="dark"] .budget-page input,
+html[data-theme="dark"] .budget-page select,
+html[data-theme="dark"] .budget-page textarea,
+html[data-theme="dark"] .budget-container input,
+html[data-theme="dark"] .budget-container select,
+html[data-theme="dark"] .budget-container textarea {
+  background: #273449 !important;
+  color: #f1f5f9 !important;
+  border-color: #475569 !important;
+}
+
+html[data-theme="dark"] .budget-page input::placeholder,
+html[data-theme="dark"] .budget-container input::placeholder {
+  color: #b6c2d2 !important;
+  opacity: 1;
+}
+
+/* Dark mode: progress tracks and nested boxes */
+html[data-theme="dark"] .budget-card .progress-bar,
+html[data-theme="dark"] .group-budget-card .progress-bar,
+html[data-theme="dark"] .budget-card .progress-track,
+html[data-theme="dark"] .group-budget-card .progress-track {
+  background-color: #374151 !important;
+}
+
+/* Light mode: personal and group budget cards */
+html[data-theme="light"] .personal-budget,
+html[data-theme="light"] .personal-budget-card,
+html[data-theme="light"] .group-budget-card,
+html[data-theme="light"] .budget-card,
+html[data-theme="light"] .budget-section,
+body[data-theme="light"] .personal-budget,
+body[data-theme="light"] .personal-budget-card,
+body[data-theme="light"] .group-budget-card,
+body[data-theme="light"] .budget-card,
+body[data-theme="light"] .budget-section {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  color: #1e293b !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06) !important;
+}
+
+/* Light mode: budget headings and labels */
+html[data-theme="light"] .budget-card h1,
+html[data-theme="light"] .budget-card h2,
+html[data-theme="light"] .budget-card h3,
+html[data-theme="light"] .budget-card h4,
+html[data-theme="light"] .budget-card label,
+html[data-theme="light"] .group-budget-card strong {
+  color: #1e293b !important;
+}
+
+/* Light mode: inputs */
+html[data-theme="light"] .budget-page input,
+html[data-theme="light"] .budget-page select,
+html[data-theme="light"] .budget-page textarea,
+html[data-theme="light"] .budget-container input,
+html[data-theme="light"] .budget-container select,
+html[data-theme="light"] .budget-container textarea {
+  background: #ffffff !important;
+  color: #1e293b !important;
+  border-color: #cbd5e1 !important;
+}
+
+html[data-theme="light"] .budget-page input::placeholder,
+html[data-theme="light"] .budget-container input::placeholder {
+  color: #64748b !important;
+  opacity: 1;
+}
+
+/* ==========================================
+   TRACKLY BUDGET - EXACT VISIBILITY FIX
+   ========================================== */
+
+/* Main budget page */
+html[data-theme="dark"] .budget-page,
+body[data-theme="dark"] .budget-page {
+  background: transparent !important;
+  color: #f1f5f9 !important;
+}
+
+html[data-theme="light"] .budget-page,
+body[data-theme="light"] .budget-page {
+  background: transparent !important;
+  color: #1e293b !important;
+}
+
+/* Personal Budget card and main Group Budgets card */
+html[data-theme="dark"] .budget-page .dashboard-card,
+body[data-theme="dark"] .budget-page .dashboard-card {
+  background: #1e293b !important;
+  color: #f1f5f9 !important;
+  border: 1px solid #3b475a !important;
+  box-shadow: none !important;
+}
+
+html[data-theme="light"] .budget-page .dashboard-card,
+body[data-theme="light"] .budget-page .dashboard-card {
+  background: #ffffff !important;
+  color: #1e293b !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06) !important;
+}
+
+/* Monthly Budget, Total Spent, Remaining boxes */
+html[data-theme="dark"] .budget-page .budget-detail-grid > div,
+body[data-theme="dark"] .budget-page .budget-detail-grid > div {
+  background: #273449 !important;
+  color: #f1f5f9 !important;
+  border: 1px solid #475569 !important;
+  border-radius: 10px !important;
+  padding: 16px !important;
+}
+
+html[data-theme="light"] .budget-page .budget-detail-grid > div,
+body[data-theme="light"] .budget-page .budget-detail-grid > div {
+  background: #f8fafc !important;
+  color: #1e293b !important;
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 10px !important;
+  padding: 16px !important;
+}
+
+/* Labels: Monthly Budget, Total Spent, Remaining, etc. */
+html[data-theme="dark"] .budget-page .budget-detail-grid span,
+body[data-theme="dark"] .budget-page .budget-detail-grid span {
+  display: block;
+  color: #cbd5e1 !important;
+  opacity: 1 !important;
+}
+
+html[data-theme="dark"] .budget-page .budget-detail-grid strong,
+body[data-theme="dark"] .budget-page .budget-detail-grid strong {
+  display: block;
+  margin-top: 8px;
+  color: #ffffff !important;
+  opacity: 1 !important;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+html[data-theme="light"] .budget-page .budget-detail-grid span,
+body[data-theme="light"] .budget-page .budget-detail-grid span {
+  display: block;
+  color: #64748b !important;
+  opacity: 1 !important;
+}
+
+html[data-theme="light"] .budget-page .budget-detail-grid strong,
+body[data-theme="light"] .budget-page .budget-detail-grid strong {
+  display: block;
+  margin-top: 8px;
+  color: #0f172a !important;
+  opacity: 1 !important;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+/* Individual group budget cards */
+html[data-theme="dark"] .budget-page .group-budget-item,
+body[data-theme="dark"] .budget-page .group-budget-item {
+  background: #1e293b !important;
+  color: #f1f5f9 !important;
+  border: 1px solid #475569 !important;
+  border-radius: 12px !important;
+  padding: 18px !important;
+  margin-top: 14px !important;
+}
+
+html[data-theme="light"] .budget-page .group-budget-item,
+body[data-theme="light"] .budget-page .group-budget-item {
+  background: #ffffff !important;
+  color: #1e293b !important;
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 12px !important;
+  padding: 18px !important;
+  margin-top: 14px !important;
+}
+
+/* Group name and member count */
+html[data-theme="dark"] .budget-page .group-budget-header strong,
+body[data-theme="dark"] .budget-page .group-budget-header strong {
+  color: #f8fafc !important;
+}
+
+html[data-theme="dark"] .budget-page .group-budget-header small,
+body[data-theme="dark"] .budget-page .group-budget-header small {
+  color: #cbd5e1 !important;
+}
+
+html[data-theme="light"] .budget-page .group-budget-header strong,
+body[data-theme="light"] .budget-page .group-budget-header strong {
+  color: #0f172a !important;
+}
+
+html[data-theme="light"] .budget-page .group-budget-header small,
+body[data-theme="light"] .budget-page .group-budget-header small {
+  color: #64748b !important;
+}
+
+/* Progress area and text */
+html[data-theme="dark"] .budget-page .budget-progress-section,
+body[data-theme="dark"] .budget-page .budget-progress-section {
+  color: #cbd5e1 !important;
+}
+
+html[data-theme="light"] .budget-page .budget-progress-section,
+body[data-theme="light"] .budget-page .budget-progress-section {
+  color: #64748b !important;
+}
+
+html[data-theme="dark"] .budget-page .budget-progress-bar,
+body[data-theme="dark"] .budget-page .budget-progress-bar {
+  background: #374151 !important;
+}
+
+html[data-theme="light"] .budget-page .budget-progress-bar,
+body[data-theme="light"] .budget-page .budget-progress-bar {
+  background: #e2e8f0 !important;
+}
+
+/* Card headers and descriptions */
+html[data-theme="dark"] .budget-page .card-header h3,
+body[data-theme="dark"] .budget-page .card-header h3,
+html[data-theme="dark"] .budget-page .page-header h1,
+body[data-theme="dark"] .budget-page .page-header h1 {
+  color: #f8fafc !important;
+}
+
+html[data-theme="dark"] .budget-page .card-header p,
+body[data-theme="dark"] .budget-page .card-header p,
+html[data-theme="dark"] .budget-page .page-header p,
+body[data-theme="dark"] .budget-page .page-header p {
+  color: #cbd5e1 !important;
+}
+
+html[data-theme="light"] .budget-page .card-header h3,
+body[data-theme="light"] .budget-page .card-header h3,
+html[data-theme="light"] .budget-page .page-header h1,
+body[data-theme="light"] .budget-page .page-header h1 {
+  color: #1e293b !important;
+}
+
+html[data-theme="light"] .budget-page .card-header p,
+body[data-theme="light"] .budget-page .card-header p,
+html[data-theme="light"] .budget-page .page-header p,
+body[data-theme="light"] .budget-page .page-header p {
+  color: #64748b !important;
+}
+
+/* Edit budget forms and inputs */
+html[data-theme="dark"] .budget-page .edit-budget-form,
+body[data-theme="dark"] .budget-page .edit-budget-form {
+  background: #273449 !important;
+  color: #f1f5f9 !important;
+  border-color: #475569 !important;
+}
+
+html[data-theme="dark"] .budget-page input,
+body[data-theme="dark"] .budget-page input {
+  background: #0f172a !important;
+  color: #f8fafc !important;
+  border-color: #475569 !important;
+}
+
+html[data-theme="light"] .budget-page input,
+body[data-theme="light"] .budget-page input {
+  background: #ffffff !important;
+  color: #1e293b !important;
+  border-color: #cbd5e1 !important;
+}
+
+/* Keep button labels visible */
+html[data-theme="dark"] .budget-page .edit-budget-btn,
+body[data-theme="dark"] .budget-page .edit-budget-btn {
+  color: #ffffff !important;
+}
+
+html[data-theme="light"] .budget-page .edit-budget-btn,
+body[data-theme="light"] .budget-page .edit-budget-btn {
+  color: #1e293b !important;
+}
+/* ==========================================
+   TRACKLY - SCAN RECEIPT THEME FIX
+   Fix upload box, OCR label and four step cards
+   ========================================== */
+
+/* Main page */
+.scan-receipt-page {
+  color: var(--trackly-text, #1e293b) !important;
+}
+
+.scan-receipt-page .scan-header h1,
+.scan-receipt-page .scan-header p {
+  color: var(--trackly-text, #1e293b) !important;
+}
+
+/* Receipt cards */
+.scan-receipt-page .receipt-card,
+.scan-receipt-page .how-scan-works {
+  background: var(--trackly-card, #ffffff) !important;
+  color: var(--trackly-text, #1e293b) !important;
+  border: 1px solid var(--trackly-border, #e2e8f0) !important;
+  border-radius: 16px;
+}
+
+/* Upload Receipt and Extracted Details headings */
+.scan-receipt-page .card-heading {
+  background: transparent !important;
+  color: var(--trackly-text, #1e293b) !important;
+  border-bottom: 1px solid var(--trackly-border, #e2e8f0) !important;
+}
+
+.scan-receipt-page .card-heading h3,
+.scan-receipt-page .card-heading h3 i {
+  color: var(--trackly-text, #1e293b) !important;
+}
+
+/* Small OCR label */
+.scan-receipt-page .card-heading > span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #dbeafe !important;
+  color: #1d4ed8 !important;
+  border: 1px solid #93c5fd !important;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* Upload receipt area */
+.scan-receipt-page .upload-area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: var(--trackly-hover, #f8fafc) !important;
+  color: var(--trackly-text, #1e293b) !important;
+  border: 2px dashed var(--trackly-border, #94a3b8) !important;
+  border-radius: 16px;
+}
+  /* ==========================================
+   TRACKLY PROFILE - DARK/LIGHT THEME FIX
+   ========================================== */
+
+/* ========================================
+   TRACKLY PROFILE PAGE - THEME FIX
+======================================== */
+
+/* Main page text */
+.profile-page,
+.profile-page.profile-modern {
+  color: var(--trackly-text, #1e293b) !important;
+}
+
+/* Profile header */
+.profile-page .profile-header h1,
+.profile-page .profile-header p,
+.profile-page .profile-eyebrow {
+  color: var(--trackly-text, #1e293b) !important;
+}
+
+/* Main profile banner */
+.profile-page .profile-main-card {
+  background: var(--trackly-card, #ffffff) !important;
+  color: var(--trackly-text, #1e293b) !important;
+  border: 1px solid var(--trackly-border, #e2e8f0) !important;
+  overflow: hidden;
+}
+
+.profile-page .profile-info,
+.profile-page .profile-name-section h2,
+.profile-page .profile-name-section p,
+.profile-page .profile-location {
+  color: var(--trackly-text, #1e293b) !important;
+}
+
+/* Trackly Member badge */
+.profile-page .profile-member-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #dbeafe !important;
+  color: #1d4ed8 !important;
+  border: 1px solid #93c5fd !important;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+.profile-page .profile-member-label i {
+  color: #1d4ed8 !important;
+}
+
+/* My Groups, Expense Records and Total Spending */
+.profile-page .profile-overview-grid {
+  color: var(--trackly-text, #1e293b) !important;
+}
+
+.profile-page .profile-overview-card {
+  background: var(--trackly-card, #ffffff) !important;
+  color: var(--trackly-text, #1e293b) !important;
+  border: 1px solid var(--trackly-border, #e2e8f0) !important;
+  border-radius: 14px;
+}
+
+.profile-page .profile-overview-card span,
+.profile-page .profile-overview-card h3 {
+  color: var(--trackly-text, #1e293b) !important;
+}
+
+/* Personal Information and Account Overview cards */
+.profile-page .profile-card {
+  background: var(--trackly-card, #ffffff) !important;
+  color: var(--trackly-text, #1e293b) !important;
+  border: 1px solid var(--trackly-border, #e2e8f0) !important;
+  border-radius: 14px;
+}
+
+/* Card headings */
+.profile-page .profile-card-title {
+  color: var(--trackly-text, #1e293b) !important;
+}
+
+/* Form labels and values */
+.profile-page .profile-field label,
+.profile-page .profile-field span,
+.profile-page .profile-value,
+.profile-page .profile-bio,
+.profile-page .profile-overview-list,
+.profile-page .profile-overview-list p {
+  color: var(--trackly-text, #1e293b) !important;
+}
+
+/* Input fields and text areas */
+.profile-page input,
+.profile-page textarea,
+.profile-page select {
+  background: var(--trackly-input, #ffffff) !important;
+  color: var(--trackly-text, #1e293b) !important;
+  border: 1px solid var(--trackly-border, #e2e8f0) !important;
+}
+
+/* Placeholder text */
+.profile-page input::placeholder,
+.profile-page textarea::placeholder {
+  color: var(--trackly-muted, #64748b) !important;
+  opacity: 1;
+}
+
+/* Group membership items */
+.profile-page .group-membership,
+.profile-page .profile-groups,
+.profile-page .profile-group {
+  color: var(--trackly-text, #1e293b) !important;
+  border-color: var(--trackly-border, #e2e8f0) !important;
+}
+
+/* Helpful tip */
+.profile-page .profile-tip {
+  color: var(--trackly-text, #1e293b) !important;
+  border-color: var(--trackly-border, #e2e8f0) !important;
+}
+
+/* ========================================
+   DARK MODE
+======================================== */
+
+html[data-theme="dark"] .profile-page,
+html[data-theme="dark"] .profile-page .profile-main-card,
+html[data-theme="dark"] .profile-page .profile-overview-card,
+html[data-theme="dark"] .profile-page .profile-card {
+  background-color: var(--trackly-card, #1e2430) !important;
+  color: var(--trackly-text, #f1f5f9) !important;
+  border-color: var(--trackly-border, #383e4e) !important;
+}
+
+html[data-theme="dark"] .profile-page .profile-header h1,
+html[data-theme="dark"] .profile-page .profile-header p,
+html[data-theme="dark"] .profile-page .profile-eyebrow,
+html[data-theme="dark"] .profile-page .profile-info,
+html[data-theme="dark"] .profile-page .profile-name-section h2,
+html[data-theme="dark"] .profile-page .profile-name-section p,
+html[data-theme="dark"] .profile-page .profile-location,
+html[data-theme="dark"] .profile-page .profile-overview-card span,
+html[data-theme="dark"] .profile-page .profile-overview-card h3,
+html[data-theme="dark"] .profile-page .profile-card-title,
+html[data-theme="dark"] .profile-page .profile-field label,
+html[data-theme="dark"] .profile-page .profile-field span,
+html[data-theme="dark"] .profile-page .profile-value,
+html[data-theme="dark"] .profile-page .profile-bio,
+html[data-theme="dark"] .profile-page .profile-overview-list,
+html[data-theme="dark"] .profile-page .profile-overview-list p,
+html[data-theme="dark"] .profile-page .profile-group,
+html[data-theme="dark"] .profile-page .profile-tip {
+  color: var(--trackly-text, #f1f5f9) !important;
+}
+
+html[data-theme="dark"] .profile-page input,
+html[data-theme="dark"] .profile-page textarea,
+html[data-theme="dark"] .profile-page select {
+  background-color: var(--trackly-input, #292f3d) !important;
+  color: var(--trackly-text, #f1f5f9) !important;
+  border-color: var(--trackly-border, #383e4e) !important;
+}
+/* ==========================================
+   TRACKLY ADD EXPENSE - DARK MODE FIX
+   ========================================== */
+
+[data-theme="dark"] .add-expense-page .add-expense-card {
+  background: #1e293b !important;
+  color: #f1f5f9 !important;
+  border: 1px solid #475569 !important;
+}
+
+/* Expense title, amount, category, date, payment */
+[data-theme="dark"] .add-expense-page .input-group-custom {
+  display: flex !important;
+  align-items: stretch !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  overflow: hidden !important;
+  background: #273449 !important;
+  border: 1px solid #64748b !important;
+  border-radius: 10px !important;
+  box-shadow: none !important;
+}
+
+/* Input fields inside their wrappers */
+[data-theme="dark"] .add-expense-page .input-group-custom input,
+[data-theme="dark"] .add-expense-page .input-group-custom select {
+  flex: 1 1 auto !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  height: 56px !important;
+  margin: 0 !important;
+  padding: 12px 14px !important;
+  background-color: #273449 !important;
+  color: #f1f5f9 !important;
+  border: none !important;
+  border-radius: 0 !important;
+  outline: none !important;
+  box-shadow: none !important;
+  font-size: 15px !important;
+}
+
+/* Icons on the left side of each field */
+[data-theme="dark"] .add-expense-page .input-group-custom > i {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex: 0 0 50px !important;
+  width: 50px !important;
+  min-width: 50px !important;
+  background: #334155 !important;
+  color: #c7d2fe !important;
+  border-right: 1px solid #475569 !important;
+}
+
+/* Placeholder text */
+[data-theme="dark"] .add-expense-page .input-group-custom input::placeholder {
+  color: #cbd5e1 !important;
+  opacity: 1 !important;
+}
+
+/* Dropdown options */
+[data-theme="dark"] .add-expense-page .input-group-custom select option {
+  background: #273449 !important;
+  color: #f1f5f9 !important;
+}
+
+/* Date picker text and calendar icon */
+[data-theme="dark"] .add-expense-page input[type="date"] {
+  color-scheme: dark;
+}
+
+/* Focused fields */
+[data-theme="dark"] .add-expense-page .input-group-custom:focus-within {
+  border-color: #818cf8 !important;
+  box-shadow: 0 0 0 3px rgba(129, 140, 248, 0.18) !important;
+}
+
+/* Section headings and labels */
+[data-theme="dark"] .add-expense-page .form-section label,
+[data-theme="dark"] .add-expense-page .section-title h3 {
+  color: #f1f5f9 !important;
+}
+
+[data-theme="dark"] .add-expense-page .section-title p {
+  color: #cbd5e1 !important;
+}
+
+/* Receipt and OCR section */
+[data-theme="dark"] .add-expense-page .receipt-section {
+  border-top: 1px solid #475569 !important;
+}
+
+[data-theme="dark"] .add-expense-page .receipt-options {
+  gap: 16px !important;
+}
+
+[data-theme="dark"] .add-expense-page .receipt-upload,
+[data-theme="dark"] .add-expense-page .smart-scan-card {
+  background: #1e293b !important;
+  color: #f1f5f9 !important;
+  border: 1px solid #475569 !important;
+  border-radius: 14px !important;
+  box-shadow: none !important;
+}
+
+[data-theme="dark"] .add-expense-page .smart-scan-card {
+  display: flex !important;
+  align-items: center !important;
+  gap: 16px !important;
+  padding: 22px !important;
+  text-align: left !important;
+  cursor: pointer !important;
+  transition: background 0.2s ease, border-color 0.2s ease !important;
+}
+
+[data-theme="dark"] .add-expense-page .smart-scan-card:hover {
+  background: #273449 !important;
+  border-color: #818cf8 !important;
+}
+
+[data-theme="dark"] .add-expense-page .smart-scan-card strong,
+[data-theme="dark"] .add-expense-page .smart-scan-card span {
+  color: #f1f5f9 !important;
+}
+
+[data-theme="dark"] .add-expense-page .smart-scan-card .smart-icon {
+  background: #312e81 !important;
+  color: #c7d2fe !important;
+}
+
+[data-theme="dark"] .add-expense-page .smart-scan-card > i {
+  color: #c7d2fe !important;
+}
+
+/* Receipt upload icon and text */
+[data-theme="dark"] .add-expense-page .receipt-upload > i,
+[data-theme="dark"] .add-expense-page .receipt-upload strong,
+[data-theme="dark"] .add-expense-page .receipt-upload span {
+  color: #f1f5f9 !important;
+}
+
+/* Mobile sizing */
+@media (max-width: 600px) {
+  [data-theme="dark"] .add-expense-page .input-group-custom input,
+  [data-theme="dark"] .add-expense-page .input-group-custom select {
+    height: 50px !important;
+    font-size: 14px !important;
+  }
+
+  [data-theme="dark"] .add-expense-page .smart-scan-card {
+    padding: 16px !important;
+  }
+}

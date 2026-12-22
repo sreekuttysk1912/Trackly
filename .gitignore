@@ -1,0 +1,44 @@
+
+# Frontend dependencies
+node_modules/
+dist/
+build/
+
+# Python virtual environments
+venv/
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Database files
+db.sqlite3
+*.sqlite3
+
+# Environment and secret files
+.env
+.env.*
+!.env.example
+
+# Django generated files
+staticfiles/
+
+# Uploaded user files
+media/
+uploads/
+
+# Log files
+*.log
+
+# Editor settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+trackly/config/
+trackly/expenses/
+trackly/manage.py
